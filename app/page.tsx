@@ -3,7 +3,7 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import { Button, Logo, Reveal } from "@/components/ui";
-import StarBorder from "@/components/Motion/StarBorder";
+import CurvedLoop from "@/components/Motion/CurvedLoop";
 
 const nav = [
     ["Home", "#"],
@@ -150,7 +150,26 @@ export default function Home() {
                 </section>
 
                 <Features />
+                          
 
+                <CurvedLoop
+                marqueeText="Fixora ✦ Fixora ✦ Fixora ✦ Fixora ✦ Fixora ✦"
+                shape="arc"
+                speed={1.5}
+                curveAmount={0}
+                direction="left"
+                fontSize={26}
+                fontWeight={200}
+                letterSpacing={10}
+                separator=""
+                color="#16213b"
+                outline={false}
+                scrollBoost={0}
+                edgeFade={0}
+                interactive
+                pauseOnHover={false}
+                />
+                
                 <section className="bg-brand px-5 py-20 text-center text-white">
                     <h2 className="mx-auto max-w-2xl text-4xl font-bold">
                         Better communities start with better communication.
@@ -162,7 +181,7 @@ export default function Home() {
 
                     <div className="flex flex-wrap justify-center gap-3 text-ink">
                         <Button href="/register" ghost>
-                            Get started
+                            Get started 
                         </Button>
 
                         <Button href="/organizations/new" ghost>
