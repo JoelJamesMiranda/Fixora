@@ -369,11 +369,11 @@ export default function DashboardPage() {
                   key={label}
                   href={href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`group flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
+                  className={`group flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition ${
                     active
-                        ? 'bg-brand/10 text-brand'
-                        : 'text-[#727B73] hover:bg-brand/5 hover:text-brand'
-                    }`}
+                      ? 'bg-blue-50 text-[#263329]'
+                      : 'text-[#727B73] hover:bg-[#F6F8F6] hover:text-brand'
+                  }`}
                 >
                   <Icon size={18} strokeWidth={1.8} />
                   {label}
@@ -783,8 +783,8 @@ export default function DashboardPage() {
                       href={action.href}
                       className={`group flex h-full min-h-[130px] flex-col justify-between rounded-xl border p-4 transition ${
                         action.primary
-                            ? 'border-brand bg-brand text-white hover:bg-brand/90'
-                            : 'border-[#E8EDE8] bg-white text-[#263329] hover:border-brand/30 hover:bg-brand/5'
+                          ? 'border-brand bg-brand text-white hover:bg-blue-700'
+                          : 'border-[#E8EDE8] bg-white text-[#263329] hover:border-[#BFD9C3] hover:bg-[#FBFDFB]'
                       }`}
                     >
                       <div className="flex items-center justify-between">
@@ -843,3 +843,5 @@ export default function DashboardPage() {
     </div>
   );
 }
+
+
